@@ -10,9 +10,10 @@ I follow.
 
 This year I have chosen to use the following tools:
 - Python 3.15.3
-- Prek
-- Just
-- ...
+- Prek 0.5.11 - fast pre-commit hooks
+- ruff 0.17.6 - fast formatting and code validation
+- pytest 8.4.2
+- Just 1.58.0 - alternative to make
 
 All development is completed using [VS Code](https://code.visualstudio.com).
 
@@ -24,7 +25,7 @@ Firstly create a venv.
 
 Then install the dependencies.
 ```bash
-╰─❯
+╰─❯ just sync
 ```
 
 Then install the prek hooks.
@@ -37,7 +38,7 @@ The environment is now setup and ready to go.
 ## Testing
 To run all the tests:
 ```bash
-╰─❯
+╰─❯ just test
 ```
 
 To run a single test file:
@@ -56,7 +57,7 @@ The prek hook should kick-in, when it does it will lint and prettify the code.
 |                                                | Challenge              |                                         Task 1                                          |                                         Task 2                                          |
 | :--------------------------------------------- | :--------------------- | :-------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------: |
 | [Day 01](https://adventofcode.com/2026/day/1)  | Dusty Shed             | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_01/d01_01.py) | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_01/d01_02.py) |
-| [Day 02](https://adventofcode.com/2026/day/2)  | Fulminating Farmland   |  |  |
+| [Day 02](https://adventofcode.com/2026/day/2)  | Fulminating Farmland   | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_02/d02_01.py) | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_02/d02_02.py) |
 | [Day 03](https://adventofcode.com/2026/day/3)  | Foggy Forest           | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_03/d03_01.py) |  |
 | [Day 04](https://adventofcode.com/2026/day/4)  | Perilous Pier          |  |  |
 | [Day 05](https://adventofcode.com/2026/day/5)  | Rhythmic Factory       |  |  |
