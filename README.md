@@ -66,5 +66,5 @@ The prek hook should kick-in, when it does it will lint and prettify the code.
 | [Day 08](https://adventofcode.com/2026/day/8)  | Word Pass              |  |  |
 | [Day 09](https://adventofcode.com/2026/day/9)  | Peaceful Parlor        |  |  |
 | [Day 10](https://adventofcode.com/2026/day/10) | Icy Expanse            | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_10/d10_01.py) |  |
-| [Day 11](https://adventofcode.com/2026/day/11) | Sprawling Warehouse    |  |  |
+| [Day 11](https://adventofcode.com/2026/day/11) | Sprawling Warehouse    | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_11/d11_01.py) |  |
 | [Day 12](https://adventofcode.com/2026/day/12) | Unfathomable Workshop  |  |  |

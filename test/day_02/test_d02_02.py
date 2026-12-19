@@ -10,7 +10,7 @@ from day_02.d02_02 import process_input
 from test.utils.get_file_content import get_input
 
 
-class TestTask01(unittest.TestCase):
+class TestTask02(unittest.TestCase):
     def test_example_input_01(self):
         file_content = get_input("test/day_02/example01.txt")
 
