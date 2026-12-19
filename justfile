@@ -4,7 +4,7 @@ default:
 
 # Sync virtual environment with lockfile
 sync:
-    uv sync --locked
+    UV_DEFAULT_INDEX=https://pypi.org/simple uv sync --locked
 
 # Run linter and formatter checks
 lint:
