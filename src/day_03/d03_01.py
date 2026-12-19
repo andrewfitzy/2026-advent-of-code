@@ -11,7 +11,7 @@ def count_squares(map, x, y):
     return square_count
 
 
-def process_map(mapp):
+def process_input(mapp):
     squares = 0
     for y in range(len(mapp)):
         for x in range(len(mapp[y])):

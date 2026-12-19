@@ -58,7 +58,7 @@ The prek hook should kick-in, when it does it will lint and prettify the code.
 | :--------------------------------------------- | :--------------------- | :-------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------: |
 | [Day 01](https://adventofcode.com/2026/day/1)  | Dusty Shed             | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_01/d01_01.py) | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_01/d01_02.py) |
 | [Day 02](https://adventofcode.com/2026/day/2)  | Fulminating Farmland   | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_02/d02_01.py) | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_02/d02_02.py) |
-| [Day 03](https://adventofcode.com/2026/day/3)  | Foggy Forest           | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_03/d03_01.py) |  |
+| [Day 03](https://adventofcode.com/2026/day/3)  | Foggy Forest           | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_03/d03_01.py) | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_03/d03_02.py) | |
 | [Day 04](https://adventofcode.com/2026/day/4)  | Perilous Pier          |  |  |
 | [Day 05](https://adventofcode.com/2026/day/5)  | Rhythmic Factory       |  |  |
 | [Day 06](https://adventofcode.com/2026/day/6)  | Obscured Airfield      |  |  |

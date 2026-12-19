@@ -6,7 +6,7 @@ import unittest
 import pytest
 
 # From apps
-from day_03.d03_01 import process_map
+from day_03.d03_01 import process_input
 from test.utils.get_file_content import get_input
 
 
@@ -16,7 +16,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 1
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_02(self):
@@ -24,7 +24,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 1
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_03(self):
@@ -32,7 +32,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 1
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_04(self):
@@ -40,7 +40,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 1
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_05(self):
@@ -48,7 +48,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 2
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_06(self):
@@ -56,7 +56,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 2
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_07(self):
@@ -64,7 +64,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 2
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_08(self):
@@ -72,7 +72,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 2
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_09(self):
@@ -80,7 +80,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 5
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     def test_example_input_10(self):
@@ -88,7 +88,7 @@ class TestTask01(unittest.TestCase):
 
         expected = 30
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
 
     @pytest.mark.skipif(
@@ -100,5 +100,5 @@ class TestTask01(unittest.TestCase):
 
         expected = 380
 
-        result = process_map(file_content)
+        result = process_input(file_content)
         assert result == expected
