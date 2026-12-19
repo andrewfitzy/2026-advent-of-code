@@ -62,7 +62,7 @@ The prek hook should kick-in, when it does it will lint and prettify the code.
 | [Day 04](https://adventofcode.com/2026/day/4)  | Perilous Pier          |  |  |
 | [Day 05](https://adventofcode.com/2026/day/5)  | Rhythmic Factory       |  |  |
 | [Day 06](https://adventofcode.com/2026/day/6)  | Obscured Airfield      | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_06/d06_01.py) |  |
-| [Day 07](https://adventofcode.com/2026/day/7)  | Lava Flows             |  |  |
+| [Day 07](https://adventofcode.com/2026/day/7)  | Lava Flows             | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_07/d07_01.py) |  |
 | [Day 08](https://adventofcode.com/2026/day/8)  | Word Pass              |  |  |
 | [Day 09](https://adventofcode.com/2026/day/9)  | Peaceful Parlor        |  |  |
 | [Day 10](https://adventofcode.com/2026/day/10) | Icy Expanse            | [🌟](https://github.com/andrewfitzy/2026-advent-of-code/blob/main/src/day_10/d10_01.py) |  |
