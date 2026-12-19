@@ -19,6 +19,7 @@ lint = [
 
 [tool.uv]
 package = false
+exclude-newer = "20 days"
 
 [tool.ruff]
 line-length = 100
